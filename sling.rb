@@ -5,20 +5,20 @@
 class Sling < Formula
   desc "Data Integration made simple, from the command line. Extract and load data from popular data sources to destinations with high performance and ease."
   homepage "https://slingdata.io/"
-  version "1.6.9"
+  version "1.6.10"
   depends_on :macos
 
   on_intel do
-    url "https://github.com/slingdata-io/sling-cli/releases/download/v1.6.9/sling_darwin_amd64.tar.gz"
-    sha256 "0f53ce5d9e083c6eab75e8696f0601663e04d55ebb76be51c477110150063f63"
+    url "https://github.com/slingdata-io/sling-cli/releases/download/v1.6.10/sling_darwin_amd64.tar.gz"
+    sha256 "ff58b6f3cdf1ffab0c7cadefd4f925b1242ec222c29b09a22d37ceffcef140a0"
 
     def install
       bin.install "sling"
     end
   end
   on_arm do
-    url "https://github.com/slingdata-io/sling-cli/releases/download/v1.6.9/sling_darwin_arm64.tar.gz"
-    sha256 "df82c9f9b51c5460af186864b3eef3b2ba6a3b691c31ab7330033e06017a5044"
+    url "https://github.com/slingdata-io/sling-cli/releases/download/v1.6.10/sling_darwin_arm64.tar.gz"
+    sha256 "8c7a8ddcb96cd46f7626b11d15b3153f1f6f626f96178ca5ac1291ed4dd5401b"
 
     def install
       bin.install "sling"
